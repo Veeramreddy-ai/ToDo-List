@@ -1,0 +1,57 @@
+.table{
+    margin-top: 20px;
+    box-shadow: 2px 2px 2px gray;
+    width: 430px;
+    border-radius: 5px;
+}
+
+.del{
+    box-shadow: 1px 1px 1px gray;
+    border-radius: 5px;
+    background: linear-gradient(rgb(245, 223, 165),rgb(248, 96, 96));
+}
+
+.del1{
+    width: 100%;
+    border-radius: 5px;
+}
+
+.del1:hover{
+    transform: scale(1.15);
+}
+
+.add{
+    width: 80px;
+    box-shadow: 1px 1px 1px gray;
+}
+
+.add:hover{
+    transform: scale(1.15);
+
+}
+
+.text{
+    width: 480px;
+}
+
+.div{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.div1{
+    display: flex;
+    justify-content: center;
+}
+
+.div2{
+    margin-top: 200px;
+}
+
+
+.tex{
+    text-shadow: 2px 2px 2px gray;
+}
+
